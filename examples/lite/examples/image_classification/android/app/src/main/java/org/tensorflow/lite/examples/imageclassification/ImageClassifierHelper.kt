@@ -29,6 +29,15 @@ import org.tensorflow.lite.task.core.BaseOptions
 import org.tensorflow.lite.task.core.vision.ImageProcessingOptions
 import org.tensorflow.lite.task.vision.classifier.Classifications
 import org.tensorflow.lite.task.vision.classifier.ImageClassifier
+// Thư viện xử lý thủ công (Interpreter & Support Library)
+import org.tensorflow.lite.Interpreter
+import org.tensorflow.lite.DataType
+import org.tensorflow.lite.support.common.FileUtil
+import org.tensorflow.lite.support.common.ops.NormalizeOp
+import org.tensorflow.lite.support.label.TensorLabel
+import org.tensorflow.lite.support.tensorbuffer.TensorBuffer
+import org.tensorflow.lite.support.image.ops.ResizeOp
+import org.tensorflow.lite.task.vision.classifier.Category // Để tái sử dụng UI cũ
 
 class ImageClassifierHelper(
     var threshold: Float = 0.5f,
@@ -156,6 +165,8 @@ class ImageClassifierHelper(
         const val MODEL_EFFICIENTNETV0 = 1
         const val MODEL_EFFICIENTNETV1 = 2
         const val MODEL_EFFICIENTNETV2 = 3
+        const val MODEL_CACAO = 4          // ID cho Cacao
+        const val MODEL_DURIAN = 5         // ID cho Sầu riêng
 
         private const val TAG = "ImageClassifierHelper"
     }

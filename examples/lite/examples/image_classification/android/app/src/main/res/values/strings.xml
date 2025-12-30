@@ -48,5 +48,7 @@
         <item>EfficientNet Lite0</item>
         <item>EfficientNet Lite1</item>
         <item>EfficientNet Lite2</item>
+        <item>Cacao (EfficientNetB0)</item>
+        <item>Sầu Riêng (EfficientNetB0)</item>
     </string-array>
 </resources>
